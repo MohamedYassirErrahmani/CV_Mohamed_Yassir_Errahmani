@@ -9,7 +9,7 @@ include-after-body:
   text: |
     <footer class="cv-footer">
       <p>© 2026 Mohamed Yassir Errahmani · <a href="mailto:mohamed-yassir.errahmani@umontpellier.fr">Contact</a> · <a href="https://orcid.org/0000-0001-8403-298X">ORCID</a> · <a href="https://github.com/MohamedYassirErrahmani">GitHub</a></p>
-      <p>Dernière mise à jour : octobre 2026 · <a href="en/" data-lang-switch hreflang="en" lang="en">English version</a></p>
+      <p>Dernière mise à jour : décembre 2026 · <a href="en/" data-lang-switch hreflang="en" lang="en">English version</a></p>
     </footer>
 ---
 
@@ -59,8 +59,8 @@ include-after-body:
 
 <!-- =========================== Chiffres clés ========================= -->
 <div class="stats">
-  <div><b>17</b>articles dans des revues à comité de lecture</div>
-  <div><b>7</b>publications en premier auteur</div>
+  <div><b>22</b>publications (2020–2026)</div>
+  <div><b>9</b>publications en premier auteur</div>
   <div><b>7</b>communications en congrès</div>
   <div><b>10</b>pays européens — cohorte EXHES</div>
 </div>
@@ -186,11 +186,13 @@ Conception et animation de modules académiques avancés en biostatistique, épi
 
 ## Publications scientifiques {#publications}
 
-17 articles dans des revues à comité de lecture (2020–2026).
+22 publications (2020–2026), dont 4 communications de congrès publiées dans l'*European Respiratory Journal* (congrès ERS 2026).
 
-### Publications en premier auteur (7)
+### Publications en premier auteur (9)
 
 ::: {.pubs}
+- **Errahmani MY** et al. Predictors of weight variations in patients with COPD: a longitudinal cohort study. *European Respiratory Journal*, 2026. [10.1183/13993003.congress-2026.PA1556](https://doi.org/10.1183/13993003.congress-2026.PA1556){.doi} [Communication de congrès]{.tag}
+- Margot Ceresola\*, **Errahmani MY**\* et al. Impact of early versus delayed biologic therapy initiation on severe asthma outcomes. *European Respiratory Journal*, 2026. [10.1183/13993003.congress-2026.PA3710](https://doi.org/10.1183/13993003.congress-2026.PA3710){.doi} [Communication de congrès]{.tag} \* Co-premiers auteurs.
 - **Errahmani MY** et al. The Exposure and Health Examination Survey mother-child(ren) cohort profile: applying the exposome to the comprehension of child's health and development joining singletons and twins data. *Exposome*, 2025. [10.1093/exposome/osaf009](https://doi.org/10.1093/exposome/osaf009){.doi}
 - **Errahmani MY** et al. Association between Cardiac radiation exposure and the risk of arrhythmia and conduction disorders in breast cancer patients treated with radiotherapy: A case–control study. *Archives of Cardiovascular Diseases Supplements*, 2023. [10.1016/j.acvdsp.2022.10.317](https://doi.org/10.1016/j.acvdsp.2022.10.317){.doi}
 - **Errahmani MY** et al. Supraventricular cardiac conduction system exposure in breast cancer patients treated with radiotherapy and association with heart and cardiac chambers doses. *Clinical and Translational Radiation Oncology*, 2022. [10.1016/j.ctro.2022.10.015](https://doi.org/10.1016/j.ctro.2022.10.015){.doi}
@@ -200,9 +202,12 @@ Conception et animation de modules académiques avancés en biostatistique, épi
 - **Errahmani MY** et al. Breast cancer radiotherapy and risk of pacemaker implantation: an epidemiologic analysis using the French nationwide claims database. *European Heart Journal*, 2021. [10.1093/eurheartj/ehab724.2845](https://doi.org/10.1093/eurheartj/ehab724.2845){.doi}
 :::
 
-### Publications en collaboration — co-auteur (10)
+### Publications en collaboration — co-auteur (13)
 
 ::: {.pubs}
+- Luciana Kase Tanno et al., **Errahmani MY**. Clinical history of food-induced anaphylaxis and its concordance with oral food challenge phenotypes. *Journal of Allergy and Hypersensitivity Diseases*, 2026. [10.1016/j.jahd.2026.100080](https://doi.org/10.1016/j.jahd.2026.100080){.doi}
+- Ana-Lucia Tula, **Errahmani MY** et al. Modeling COPD worsening: a longitudinal cohort study. *European Respiratory Journal*, 2026. [10.1183/13993003.congress-2026.PA1546](https://doi.org/10.1183/13993003.congress-2026.PA1546){.doi} [Communication de congrès]{.tag}
+- Léo Grassion et al., **Errahmani MY**. Hypercapnia is associated with lower muscle mass in Chronic Obstructive Pulmonary Disease (COPD). *European Respiratory Journal*, 2026. [10.1183/13993003.congress-2026.PA1592](https://doi.org/10.1183/13993003.congress-2026.PA1592){.doi} [Communication de congrès]{.tag}
 - Annisa et al., **Errahmani MY** (dernier auteur). Indoor Air Quality and Sleep Outcomes Among Schoolchildren: A Cross-Sectional Study in Yogyakarta and Sleman, Indonesia. *Aerosol and Air Quality Research*, 2026. [10.1007/s44408-026-00142-1](https://doi.org/10.1007/s44408-026-00142-1){.doi}
 - Sbabou M, Bendahhou K, **Errahmani MY**, Tabiti H, Souha S, Tahiri Jouti N. Breast Cancer Health Literacy and Screening Behaviors in Morocco: Assessment of Knowledge, Practices, and Barriers. *Indian Journal of Gynecologic Oncology*, 2025. [10.1007/s40944-025-01082-1](https://doi.org/10.1007/s40944-025-01082-1){.doi}
 - Madich FZ, **Errahmani MY**, Ait Said L, Warda K, Zahlane K. Emerging trends and resistance patterns of extended-spectrum beta-lactamases producing Enterobacteriaceae: an epidemiological insight from Ibn Tofail hospital in Marrakesh, Morocco. *Journal of Infection in Developing Countries*, 2025. [Accepté pour publication]{.tag}
